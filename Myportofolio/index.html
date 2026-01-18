@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fritz John | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">FJ</div>
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="hero-label">Hi I'm</span>
+        <h1>Fritz John</h1>
+        <p class="subtitle">Web Developer</p>
+        <p class="description">
+          I am an Information Technology student who is highly motivated,
+          dependable, and prepared to work in a professional environment. I am
+          capable of working independently as well as collaborating effectively
+          within a team. I am eager to apply my technical skills, continue
+          learning, and contribute positively to organizational goals
+        </p>
+        <a href="mailto:bantolinao.fritzjohn.16@gmail.com" class="btn"
+          >Email Me</a
+        >
+      </div>
+      <div class="hero-visual">
+        <div class="visual-element">
+          <img src="capstone/pp.jpg" alt="Profile Picture" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm passionate about building web systems. I specialize in
+        HTML,CSS,JavaScript, PHP, MySQL.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="skills-subtitle">Technology</p>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <i class="fab fa-html5"></i>
+          <span>HTML</span>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-css3-alt"></i>
+          <span>CSS</span>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-js-square"></i>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-item">
+          <i class="fab fa-php"></i>
+          <span>PHP</span>
+        </div>
+        <div class="skill-item">
+          <i class="fas fa-database"></i>
+          <span>MySQL</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="education-container">
+        <div class="education-item">
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p class="school-name">
+            Carlos Hilado Memorial State University - Alijis Campus
+          </p>
+          <p class="graduation-year">Expected Graduation: 2026</p>
+          <p class="description">
+            Specializing in web development with focus on full-stack development
+            and database management.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <!-- Capstone Project -->
+        <div class="project-card">
+          <div class="project-badge">Capstone Project</div>
+          <div class="carousel">
+            <div class="carousel-container">
+              <img
+                class="carousel-slide active"
+                src="capstone/capstone1.png"
+                alt="Project screenshot 1"
+              />
+              <img
+                class="carousel-slide"
+                src="capstone/capstone2.png"
+                alt="Project screenshot 2"
+              />
+              <img
+                class="carousel-slide"
+                src="capstone/capstone3.png"
+                alt="Project screenshot 3"
+              />
+            </div>
+            <button class="carousel-btn prev" onclick="prevSlide(this)">
+              ❮
+            </button>
+            <button class="carousel-btn next" onclick="nextSlide(this)">
+              ❯
+            </button>
+            <div class="carousel-dots">
+              <span class="dot active" onclick="goToSlide(this, 0)"></span>
+              <span class="dot" onclick="goToSlide(this, 1)"></span>
+              <span class="dot" onclick="goToSlide(this, 2)"></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>
+              Littlelink : An Educational Hub For Younger Learners of St Benilde
+            </h3>
+            <p class="project-description">
+              An educational hub platform designed for younger learners at St
+              Benilde, providing a comprehensive learning environment with
+              interactive content and resources.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <span class="arrow">→</span>
+          </div>
+        </div>
+
+        <!-- Mini Capstone Project -->
+        <div class="project-card">
+          <div class="project-badge">Mini Capstone</div>
+          <div class="carousel">
+            <div class="carousel-container">
+              <img
+                class="carousel-slide active"
+                src="minicapstone/mini1.png"
+                alt="GIS screenshot 1"
+              />
+              <img
+                class="carousel-slide"
+                src="minicapstone/mini2.png"
+                alt="GIS screenshot 2"
+              />
+              <img
+                class="carousel-slide"
+                src="minicapstone/mini3.png"
+                alt="GIS screenshot 3"
+              />
+            </div>
+            <button class="carousel-btn prev" onclick="prevSlide(this)">
+              ❮
+            </button>
+            <button class="carousel-btn next" onclick="nextSlide(this)">
+              ❯
+            </button>
+            <div class="carousel-dots">
+              <span class="dot active" onclick="goToSlide(this, 0)"></span>
+              <span class="dot" onclick="goToSlide(this, 1)"></span>
+              <span class="dot" onclick="goToSlide(this, 2)"></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Aldotspect Auto Management System</h3>
+            <p class="project-description">
+              An automated management system for vehicle and asset management,
+              streamlining inspection, maintenance, and tracking processes
+              efficiently.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <span class="arrow">→</span>
+          </div>
+        </div>
+
+        <!-- Small Project -->
+        <div class="project-card">
+          <div class="project-badge">Library System</div>
+          <div class="carousel">
+            <div class="carousel-container">
+              <img
+                class="carousel-slide active"
+                src="smallproject/small1.png"
+                alt="E-commerce screenshot 1"
+              />
+              <img
+                class="carousel-slide"
+                src="smallproject/small2.png"
+                alt="E-commerce screenshot 2"
+              />
+              <img
+                class="carousel-slide"
+                src="smallproject/small3.png"
+                alt="E-commerce screenshot 3"
+              />
+            </div>
+            <button class="carousel-btn prev" onclick="prevSlide(this)">
+              ❮
+            </button>
+            <button class="carousel-btn next" onclick="nextSlide(this)">
+              ❯
+            </button>
+            <div class="carousel-dots">
+              <span class="dot active" onclick="goToSlide(this, 0)"></span>
+              <span class="dot" onclick="goToSlide(this, 1)"></span>
+              <span class="dot" onclick="goToSlide(this, 2)"></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Simple Library System</h3>
+            <p class="project-description">
+              A library management system for cataloging, searching, and
+              managing books and library resources with user-friendly interface.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Google Auth</span>
+            </div>
+            <span class="arrow">→</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>
+          Email:
+          <a href="mailto:bantolinao.fritzjohn.16@gmail.com"
+            >bantolinao.fritzjohn.16@gmail.com</a
+          >
+        </p>
+        <p>
+          GitHub:
+          <a href="https://github.com/Fritzjohn11111" target="_blank"
+            >github.com/Fritzjohn11111</a
+          >
+        </p>
+      </div>
+      <div class="social-links">
+        <a
+          href="mailto:bantolinao.fritzjohn.16@gmail.com"
+          class="social-btn"
+          title="Email"
+        >
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a
+          href="https://www.facebook.com/fritzjohn.bantolinao.16"
+          target="_blank"
+          class="social-btn"
+          title="Facebook"
+        >
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a
+          href="https://github.com/Fritzjohn11111"
+          target="_blank"
+          class="social-btn"
+          title="GitHub"
+        >
+          <i class="fab fa-github"></i>
+        </a>
+        <a
+          href="https://www.instagram.com/ztirf_05/"
+          target="_blank"
+          class="social-btn"
+          title="Instagram"
+        >
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Fritz John</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
